@@ -27,15 +27,18 @@
 <body>
 <div class="wrap">
   <h1>Snooker Shot Trainer</h1>
-  <p class="sub">מאמן סנוקר - אפליקציית אנדרואיד אישית לאימון מכות ישרות: הטלפון עומד על חצובה מאחורי הכיס, מצלם כל מכה ונותן משוב בקול ובדוח.</p>
+  <p class="sub">מאמן סנוקר - אפליקציית אנדרואיד אישית לאימון מכות ישרות: הטלפון עומד על חצובה מאחורי הכיס, מצלם כל מכה ונותן משוב בקול ובדוח. אפשר להוסיף טלפון שני, בצד השולחן.</p>
 
   <div class="card">
     <h2>מה האפליקציה עושה</h2>
     <ul>
-      <li>כיול קולי קצר, שלומד את השולחן, התאורה, צבעי הכדורים, המקל והתנועה של השחקן.</li>
-      <li>סשן חי: אחרי כל מכה האפליקציה אומרת נכנס או החטאה, ואם הראש עלה או המרפק יצא מהקו.</li>
-      <li>דוח מלא לכל סשן: מיקום הקצה על הלבן, קו הכדור הלבן, הראש, המרפק, התנופה לאחור ומהירות המקל, עם גרפים, תמונות מסומנות וקטעי וידאו של כל מכה.</li>
-      <li>הערות אימון מ-Claude, למי שבוחר להזין מפתח אישי.</li>
+      <li>כיול קולי, שלומד את השולחן, התאורה, צבעי הכדורים, המקל והתנועה של השחקן.</li>
+      <li>סשן חי: אחרי כל מכה האפליקציה אומרת אם הכדור נכנס או החטיא, ואת הטעויות לפי סדר העדיפויות שהשחקן בחר: הראש, המרפק, כיוון המקל.</li>
+      <li>דוח מלא לכל סשן: מיקום הקצה על הלבן, קו הכדור הלבן, הראש, המרפק, השגרה (העצירות, השיופים, התנופה לאחור והתנופה קדימה), מהירות המקל, סוג המכה, ואיפה כדור המטרה נכנס לכיס. עם תמונות מסומנות, קטעי וידאו של כל מכה, ונגן שמראה את המכה משני הטלפונים זה לצד זה.</li>
+      <li>היסטוריה: גרפים של ההתקדמות לאורך הסשנים, עקביות השגרה לעומת ההרגל של השחקן עצמו, ומה הולך יחד עם ההחטאות.</li>
+      <li>תכנון סשן: רשימת מכות (עוצמה, אורך תנופה, טעויות מכוונות). הקול אומר מה המכה הבאה, והדוח משווה את התכנון למה שנמדד.</li>
+      <li>טלפון שני, לא חובה: עומד בצד השולחן ומודד את מה שקשה לראות מלפנים, כמו אורך התנופה לאחור, ההמשך אחרי הפגיעה בלבן והגובה של המקל. שני הטלפונים מתחברים ישירות זה לזה ב־Wi-Fi Direct, בלי אינטרנט.</li>
+      <li>הערות אימון מ־Claude, ובדיקה שנייה של הסימונים בתמונות בעזרת Claude, למי שבוחר להזין מפתח אישי.</li>
       <li>קובץ PDF של הסשן לשיתוף.</li>
     </ul>
   </div>
@@ -43,9 +46,10 @@
   <div class="card">
     <h2>איפה נשמרים הנתונים</h2>
     <ul>
-      <li>הסרטונים, הכיולים והדוחות נשמרים במכשיר עצמו.</li>
+      <li>הסרטונים, הכיולים והדוחות נשמרים במכשיר עצמו. עם טלפון שני, סרטון הצד נשמר בטלפון הצדדי, וקטעים קצרים ותמונות של כל מכה עוברים ממנו ישירות לטלפון הראשי.</li>
       <li>אפשר לחבר חשבון גוגל כדי לגבות לתיקייה גלויה בשם "Snooker Shot Trainer" בגוגל דרייב של המשתמש. האפליקציה רואה רק את הקבצים שהיא עצמה יצרה.</li>
       <li>אין שרת, אין חשבונות משתמשים, ואין איסוף מידע.</li>
+      <li>למי שהזין מפתח אישי של Anthropic: נתוני הסשן נשלחים ל־Anthropic כמספרים וטקסט כשמבקשים הערת אימון, ותמונה אחת חתוכה של כל מכה ושל כל כיול נשלחת לבדיקת הסימונים. אפשר לכבות את בדיקת התמונות בהגדרות.</li>
     </ul>
   </div>
 
@@ -60,14 +64,16 @@
   <div class="card en" lang="en">
     <h2>About (English)</h2>
     <ul>
-      <li>Snooker Shot Trainer is a personal Android app for practising straight snooker shots. The phone stands on a tripod behind the pocket, films each shot and gives spoken and written feedback: pot or miss, head movement, elbow position, the tip's contact on the white, the cue-ball line, backswing and cue speed.</li>
-      <li>All recordings, calibrations and reports are stored on the device. Optionally, backups go to a visible folder named "Snooker Shot Trainer" in the user's own Google Drive.</li>
-      <li>There is no server, no user accounts and no data collection. <a href="privacy.html">Privacy policy</a></li>
+      <li>Snooker Shot Trainer is a personal Android app for practising straight snooker shots. The phone stands on a tripod behind the pocket, films each shot and gives spoken and written feedback: pot or miss, head and elbow movement, the tip's contact on the white, the cue-ball line, the pre-shot routine (pauses, feathering, backswing, delivery), cue speed, the shot type and where the object ball entered the pocket.</li>
+      <li>A guided voice calibration learns the table, the light, the ball colours, the cue and the player's movement. History shows progress across sessions, routine consistency and what goes with the misses. A session planner sets a list of shots and compares the plan with what was measured.</li>
+      <li>An optional second phone beside the table measures what is hard to see from the front, such as the backswing length, the follow-through and the cue's elevation. The two phones connect directly over Wi-Fi Direct, without the internet.</li>
+      <li>All recordings, calibrations and reports are stored on the device (with a second phone, the side video stays on the side phone). Optionally, backups go to a visible folder named "Snooker Shot Trainer" in the user's own Google Drive.</li>
+      <li>There is no server, no user accounts and no data collection. Only if the user enters their own Anthropic API key are session measurements sent to Anthropic for coaching notes, and one cropped picture per shot and per calibration for a second check of the app's marks (this check can be turned off). <a href="privacy.html">Privacy policy</a></li>
     </ul>
   </div>
 
   <footer>
-    אפליקציה אישית, מפותחת ומתוחזקת על ידי ערן מאור. אינה מופצת בחנות האפליקציות.
+    אפליקציה אישית, מפותחת ומתוחזקת על ידי ערן מאור. אינה מופצת בחנות האפליקציות. עודכן ב־6 בדצמבר 2026.
     <br><a href="../">כל האפליקציות</a>
   </footer>
 </div>

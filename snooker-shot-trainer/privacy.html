@@ -28,7 +28,7 @@
 <body>
 <div class="wrap">
   <h1>מדיניות פרטיות</h1>
-  <p class="sub">Snooker Shot Trainer (מאמן סנוקר) - אפליקציית אנדרואיד אישית · עודכן ב-31 באוקטובר 2026</p>
+  <p class="sub">Snooker Shot Trainer (מאמן סנוקר) - אפליקציית אנדרואיד אישית · עודכן ב־6 בדצמבר 2026</p>
 
   <div class="card">
     <h2>המידע שנאסף</h2>
@@ -36,6 +36,7 @@
       <li>האפליקציה אינה אוספת מידע אישי ואינה שולחת מידע לשרת כלשהו של המפתח.</li>
       <li>אין שרת, אין חשבון משתמש, אין פרסומות ואין כלי מדידה או אנליטיקה.</li>
       <li>הסרטונים, הכיולים, סימוני הכיס, תוצאות הסשנים וההגדרות נשמרים במכשיר בלבד.</li>
+      <li>עם טלפון שני בצד השולחן: סרטון הצד נשמר בטלפון הצדדי. קטעים קצרים, תמונות ומדידות של כל מכה עוברים ממנו לטלפון הראשי בחיבור ישיר בין שני הטלפונים (Wi-Fi Direct), בלי אינטרנט ובלי לעבור דרך שרת.</li>
     </ul>
   </div>
 
@@ -46,7 +47,7 @@
         <code>https://www.googleapis.com/auth/drive.file</code>.</li>
       <li>הרשאה זו מאפשרת לאפליקציה לקרוא ולכתוב רק קבצים שהאפליקציה עצמה יצרה - כלומר תיקיית הגיבוי שלה, בשם "Snooker Shot Trainer", והקבצים שבתוכה. התיקייה גלויה למשתמש בדרייב שלו.</li>
       <li>האפליקציה אינה יכולה לראות, לקרוא, לשנות או למחוק שום קובץ אחר בדרייב של המשתמש, גם לא תיקיות אחרות, מסמכים או תמונות.</li>
-      <li>מה מגובה: ההגדרות, הכיולים, סימוני הכיס ותוצאות הסשנים (כולל הערות האימון) - באופן אוטומטי. התמונות המסומנות וקטעי הווידאו של המכות שהמשתמש סימן לשמירה ("שמור להמשך") - אלא אם כיבה זאת בהגדרות האפליקציה; קטעי הווידאו עולים כברירת מחדל רק ברשת Wi-Fi. סרטוני סשן מלאים אינם מגובים.</li>
+      <li>מה מגובה: ההגדרות, הכיולים, סימוני הכיס ותוצאות הסשנים (כולל הערות האימון) - באופן אוטומטי. התמונות הקטנות של הטעויות בכל מכה. התמונות המסומנות וקטעי הווידאו של המכות שהמשתמש סימן לשמירה ("שמור להמשך") - אלא אם כיבה זאת בהגדרות האפליקציה; קטעי הווידאו עולים כברירת מחדל רק ברשת Wi-Fi. סרטוני סשן מלאים אינם מגובים.</li>
       <li>אין בגיבוי סיסמאות, אמצעי תשלום, אנשי קשר, נתוני מיקום או מפתחות API.</li>
       <li>המידע נשאר בחשבון הגוגל של המשתמש. הוא אינו מועבר, אינו נמכר ואינו משותף עם אף גורם, כולל המפתח.</li>
       <li>המידע שמתקבל מגוגל אינו משמש לפרסום, אינו נשלח לשירות בינה מלאכותית כלשהו, ואינו משמש לפיתוח או לשיפור של מודלים של בינה מלאכותית.</li>
@@ -54,11 +55,13 @@
   </div>
 
   <div class="card">
-    <h2>הערות אימון בעזרת בינה מלאכותית (Claude)</h2>
+    <h2>בינה מלאכותית (Claude): הערות אימון ובדיקת תמונות</h2>
     <ul>
-      <li>התכונה פועלת רק אם המשתמש הזין מפתח API אישי של Anthropic. המפתח נשמר במכשיר בלבד.</li>
-      <li>כשהמשתמש מבקש הערת אימון, נשלחים לשירות של Anthropic נתוני הסשן כמספרים וטקסט: המדידות של כל מכה, ואם בחר, הערה על מה שהוא עובד עליו והממוצעים של סשנים קודמים שסימן. לא נשלחים סרטונים או תמונות.</li>
-      <li>שלב זה נפרד לחלוטין מהגיבוי לדרייב, ואינו עושה שימוש בהרשאת הדרייב או במידע שהתקבל ממנה.</li>
+      <li>שתי התכונות פועלות רק אם המשתמש הזין מפתח API אישי של Anthropic. המפתח נשמר במכשיר בלבד. המידע נשלח ישירות מהמכשיר אל Anthropic עם המפתח של המשתמש, ולא דרך המפתח של האפליקציה.</li>
+      <li>הערות אימון: כשהמשתמש מבקש הערת אימון, נשלחים נתוני הסשן כמספרים וטקסט: המדידות של כל מכה, ואם בחר, הערה על מה שהוא עובד עליו והממוצעים של סשנים קודמים שסימן. לא נשלחים סרטונים או תמונות.</li>
+      <li>בדיקת תמונות: בסוף הניתוח של סשן נשלחת תמונה אחת מכל מכה, ברגע הפגיעה בלבן, ובסוף הכיול נשלחת תמונה אחת מהכיול. התמונה חתוכה סביב הכדור הלבן והיד שעל השולחן, ויכולה להראות את היד, את המקל ואת השולחן. היא נשלחת עם הקו שהאפליקציה סימנה, ו־Claude עונה אם הקו באמת נמצא על המקל. לא נשלחים סרטונים.</li>
+      <li>בדיקת התמונות פועלת כברירת מחדל כשיש מפתח. אפשר לכבות אותה בהגדרות האפליקציה, בהגדרה "בדיקת תמונות עם Claude"; כשהיא כבויה, שום תמונה לא יוצאת מהטלפון.</li>
+      <li>שתי התכונות נפרדות לחלוטין מהגיבוי לדרייב, ואינן עושות שימוש בהרשאת הדרייב או במידע שהתקבל ממנה.</li>
     </ul>
   </div>
 
@@ -70,7 +73,7 @@
       <li>ביטול ההרשאה: בעמוד ההרשאות של חשבון הגוגל, בכתובת
         <a href="https://myaccount.google.com/permissions" dir="ltr">myaccount.google.com/permissions</a>.</li>
       <li>מחיקת הגיבויים עצמם: פתיחת גוגל דרייב ומחיקת התיקייה "Snooker Shot Trainer", ולאחר מכן ריקון סל האשפה של דרייב.</li>
-      <li>הסרת האפליקציה מהמכשיר מוחקת את נתוני האפליקציה המקומיים.</li>
+      <li>הסרת האפליקציה מהמכשיר מוחקת את נתוני האפליקציה המקומיים. עם טלפון שני, יש להסיר אותה גם ממנו.</li>
     </ul>
   </div>
 
@@ -80,7 +83,9 @@
       <li>מצלמה - לצילום הכיול והסשנים. הסרטונים נשמרים במכשיר.</li>
       <li>מיקרופון - רק לפקודות קוליות ("התחל סשן", "סיים סשן" וכדומה). הזיהוי נעשה על ידי שירות זיהוי הדיבור של הטלפון, והאפליקציה אינה שומרת קול.</li>
       <li>גישה לסרטונים - כדי לנתח סרטון שהמשתמש בחר מהגלריה.</li>
-      <li>גישה לאינטרנט - רק לגיבוי לדרייב ולהערות האימון.</li>
+      <li>מכשירים בקרבת מקום ו־Wi-Fi - רק לחיבור הישיר בין שני הטלפונים. באנדרואיד 12 ומטה אנדרואיד דורש לשם כך הרשאת מיקום; האפליקציה אינה קוראת ואינה שומרת את המיקום.</li>
+      <li>התראות ועבודה ברקע - כדי שהניתוח בסוף סשן או כיול ימשיך גם כשהמסך כבוי או כשאפליקציה אחרת פתוחה (למשל בזמן שיחת טלפון), עם התראה שמראה שהניתוח רץ.</li>
+      <li>גישה לאינטרנט - רק לגיבוי לדרייב, להערות האימון ולבדיקת התמונות.</li>
     </ul>
   </div>
 
@@ -95,17 +100,17 @@
   <div class="card en" lang="en">
     <h2>Privacy policy (English)</h2>
     <ul>
-      <li>Snooker Shot Trainer (מאמן סנוקר) is a personal Android app for practising straight snooker shots. It has no server, no user accounts, no ads and no analytics.</li>
-      <li>All recordings, calibrations, pocket markings, session results and settings are stored on the device.</li>
+      <li>Snooker Shot Trainer (מאמן סנוקר) is a personal Android app for practising straight snooker shots. It has no server, no user accounts, no ads and no analytics. Updated 6 December 2026.</li>
+      <li>All recordings, calibrations, pocket markings, session results and settings are stored on the device. With an optional second phone beside the table, the side video stays on the side phone; short clips, pictures and measurements of each shot go from it to the main phone over a direct Wi-Fi Direct connection between the two phones, without the internet and without any server.</li>
       <li>If the user connects a Google account, the app requests one scope only: <code>https://www.googleapis.com/auth/drive.file</code>, which grants access to files the app itself created - its own backup folder, named "Snooker Shot Trainer" and visible to the user in Drive, and the files inside it.</li>
       <li>The app cannot see, read, modify or delete any other file in the user's Drive, including other folders, documents or photos.</li>
-      <li>What is backed up: settings, calibrations, pocket markings and session results (including coaching notes) automatically; marked pictures and the video clips of the shots the user ticked to keep ("save for later"), unless the user turns this off in the app's settings; by default the video clips are uploaded on Wi-Fi only. Full session videos are not backed up. Backups contain no passwords, no payment details, no contacts, no location data and no API keys.</li>
+      <li>What is backed up: settings, calibrations, pocket markings and session results (including coaching notes) automatically; the small pictures of each shot's mistakes; marked pictures and the video clips of the shots the user ticked to keep ("save for later"), unless the user turns this off in the app's settings; by default the video clips are uploaded on Wi-Fi only. Full session videos are not backed up. Backups contain no passwords, no payment details, no contacts, no location data and no API keys.</li>
       <li>The data stays in the user's own Google account and is never transferred, sold or shared with anyone, including the developer.</li>
       <li>Data obtained through Google APIs is not used for advertising, is not sent to any AI service, and is not used to develop, improve or train generalized artificial intelligence or machine learning models.</li>
-      <li>AI coaching notes: only if the user enters their own Anthropic API key (stored on the device only). When the user asks for a note, the session's measurements are sent to Anthropic as numbers and text, plus, if chosen, a focus note and the averages of earlier sessions the user ticked. No videos or pictures are sent. This step does not use the Drive permission or any data obtained through it.</li>
-      <li>Device permissions: camera to record calibrations and sessions; microphone only for voice commands, recognised by the phone's speech service, with no audio kept; access to videos to analyse a video the user picks; internet only for Drive backups and coaching notes.</li>
+      <li>Claude (Anthropic) features work only if the user enters their own Anthropic API key, stored on the device only; data is sent directly from the device to Anthropic with the user's key. Coaching notes: when the user asks for a note, the session's measurements are sent as numbers and text, plus, if chosen, a focus note and the averages of earlier sessions the user ticked; no videos or pictures. Picture check: when a session's analysis ends, one picture of each shot at the moment of the hit, and one picture at the end of a calibration, cropped around the white ball and the bridge hand (it may show the hand, the cue and the table), is sent with the cue line the app marked, and Claude answers whether the line is on the cue; no videos. The picture check is on by default when a key is entered and can be turned off in the app's settings ("Check the pictures with Claude"); when off, no picture leaves the phone. Neither feature uses the Drive permission or any data obtained through it.</li>
+      <li>Device permissions: camera to record calibrations and sessions; microphone only for voice commands, recognised by the phone's speech service, with no audio kept; access to videos to analyse a video the user picks; nearby devices and Wi-Fi only for the direct link between the two phones (on Android 12 and lower, Android requires the location permission for this; the app does not read or keep the location); notifications and background work so that the analysis at the end of a session or a calibration continues with the screen off or behind another app (for example during a phone call), with a notification while it runs; internet only for Drive backups, coaching notes and the picture check.</li>
       <li>Retention, deletion and revocation: backup files are kept in the "Snooker Shot Trainer" folder and the data files are updated on every backup. Turn off backup in the app's settings, revoke access at
-        <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, delete the folder "Snooker Shot Trainer" from Drive and empty the Drive trash, and uninstall the app to remove the local data.</li>
+        <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, delete the folder "Snooker Shot Trainer" from Drive and empty the Drive trash, and uninstall the app (from both phones, if two are used) to remove the local data.</li>
       <li>Contact: <a href="mailto:eran.maor76@gmail.com">eran.maor76@gmail.com</a></li>
     </ul>
   </div>
